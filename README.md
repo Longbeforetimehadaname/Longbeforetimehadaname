@@ -32,8 +32,8 @@ Teenager tinkering with anything tech-related — hardware, software, doesn't ma
 ---
 
 ##  Hackclub Stats
-<a href="https://heatmap.shymike.dev?id=62790&timezone=Europe%2FZurich&labels=true&year=current&theme=catppuccin_dark&standalone=true" title="Click to view detailed data for each day!">
-    <img alt="Hackatime activity heatmap" src="https://heatmap.shymike.dev?id=62790&timezone=Europe%2FZurich&labels=true&year=current&theme=catppuccin_dark">
+<a href="https://heatmap.shymike.dev?id=62790&timezone=Europe%2FZurich&labels=true&theme=catppuccin_dark&standalone=true" title="Click to view detailed data for each day!">
+    <img alt="Hackatime activity heatmap" src="https://heatmap.shymike.dev?id=62790&timezone=Europe%2FZurich&labels=true&theme=catppuccin_dark">
 </a>
 
 <!--
