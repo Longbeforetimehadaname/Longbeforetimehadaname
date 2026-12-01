@@ -23,7 +23,7 @@ Teenager tinkering with anything tech-related — hardware, software, doesn't ma
 
 ##  What I'm Building
 
-- **My own little robot** — currently fighting a stubborn `camera not supported` error (send help)
+- **Present for my Girlfriend** - A tech Project that I can't write in here cause ever since I told her I have smth planed she stalks my GitHub
 - **Godot 4 experiments** — pixel art, small tidy games and small game prototypes
 - **Python tools** — PDF merging scripts, automation for stuff I got tired of doing by hand
 
